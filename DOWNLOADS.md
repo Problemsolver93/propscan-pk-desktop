@@ -13,6 +13,6 @@ The folder is the distribution location for the current buyer package and its cu
 - Keep the original ZIP until installation is complete.
 - Use the included checksum file if you want to verify the downloaded package.
 
-The application includes a 7-day trial. For continued access after the trial, contact the product owner.
+The application includes a 7-day trial. For continued access after the trial, see [CONTACT.md](CONTACT.md).
 
-**Note:** This repository links to the buyer distribution folder; it does not host the application source code.
+**Note:** This repository links to the buyer distribution folder; it does not host application source code.
