@@ -2,22 +2,28 @@
 
 ## PropScan-PK
 
-PropScan-PK is a Windows desktop property research tool created for Pakistan's real estate professionals.
+PropScan-PK is a Windows desktop property research tool for real estate professionals working in Rawalpindi and Islamabad.
 
-Its purpose is to provide a dedicated workspace for property research and analysis. This repository describes the buyer-facing edition only.
+It reads posts from the property WhatsApp groups you choose and displays them as filterable plot cards, helping you review property posts without manually scrolling through long message threads.
 
-## Edition and access
+## At a glance
 
-- Product: PropScan-PK
-- Platform: Windows desktop
-- Edition: Buyer edition
-- Trial: 7 days, provided within the application
-- Download: [Buyer download folder](https://drive.google.com/drive/folders/12SbIlDxdwkOADtjz41BWDOx71Fc7SS56)
+- **Platform:** Windows 10 or 11 with Google Chrome
+- **Coverage shown in the current buyer edition:** Rawalpindi and Islamabad
+- **Input:** Your own WhatsApp account and the property groups you select
+- **Trial:** 7 days
+- **Download:** [Buyer download folder](https://drive.google.com/drive/folders/12SbIlDxdwkOADtjz41BWDOx71Fc7SS56)
 
-## Who is it for?
+## What buyers can do
 
-Real estate professionals who want a desktop tool to support their property research workflow.
+- Review plot cards showing plot number, For Sale or Wanted status, demand, society/phase/sector/street, size and posting date.
+- Filter by society, phase, sector, street, area, size and budget.
+- Switch between buyers/wanted and sellers/for sale.
+- Open the original WhatsApp post and see its group and sender.
+- Select which property groups are included.
 
-## Scope of this page
+See [FEATURES.md](FEATURES.md) for screenshots and [media/README.md](media/README.md) for demonstration videos.
 
-This is customer-facing product information. It does not publish source code, internal infrastructure, seller operations, owner-dashboard functions, customer data or private licensing implementation details.
+## Buyer edition only
+
+This repository is a public product showcase and buyer information resource. It does not publish application source code, seller operations, owner-dashboard functions, customer records, databases or private configuration.
