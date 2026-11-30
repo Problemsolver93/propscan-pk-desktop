@@ -3,7 +3,7 @@
 
 **A Windows desktop property research tool for Pakistan's real estate professionals.**
 
-PropScan-PK is designed to help real estate professionals explore property information and carry out property research through a dedicated desktop application.
+PropScan-PK reads property posts from the WhatsApp groups you choose and presents them as filterable plot cards. The current buyer edition covers Rawalpindi and Islamabad.
 
 > This is the public, buyer-facing product page for the current PropScan-PK buyer edition. It is not the application's source-code repository.
 
@@ -11,41 +11,49 @@ PropScan-PK is designed to help real estate professionals explore property infor
 
 **[Open the buyer download folder](https://drive.google.com/drive/folders/12SbIlDxdwkOADtjz41BWDOx71Fc7SS56)**
 
-The download folder contains the current buyer package and its customer instructions. Please read the included `README-FIRST` and customer instructions before installation.
+- **Platform:** Windows 10 or 11 PC with Google Chrome
+- **Coverage:** Rawalpindi and Islamabad
+- **Trial:** 7 days
+- **Delivery:** Buyer package and customer instructions via Google Drive
 
-- Platform: Windows desktop
-- Edition: Buyer edition
-- Trial: 7-day trial is included in the application
-- Delivery: Download the buyer package from Google Drive
+## See it in action
 
-## What you'll find here
+![PropScan-PK plot cards](media/demo-frames/01-plot-cards.png)
 
-- Product information and an overview
-- Buyer download and installation guidance
-- Feature information and customer-facing updates
-- Demonstration videos and screenshots as they are published
+- [Short hook reel](media/videos/01-hook-reel.mp4)
+- [Feature explainer](media/videos/02-explainer.mp4)
+- [Setup guide](media/videos/03-setup-guide.mp4) *(QR code area redacted in the public copy)*
+
+## What it does
+
+- Turns posts from selected property WhatsApp groups into plot cards.
+- Shows plot number, For Sale or Wanted status, demand, area details and posting date.
+- Filters by society, phase, sector, street, area, size and budget.
+- Switches between buyers/wanted and sellers/for sale.
+- Lets you open the original post and see its source group and sender.
+- Uses your own WhatsApp account; you choose which property groups to include.
+
+See [FEATURES.md](FEATURES.md) for the illustrated feature guide and [media/README.md](media/README.md) for demonstrations and still frames.
 
 ## Getting started
 
 1. Open the [buyer download folder](https://drive.google.com/drive/folders/12SbIlDxdwkOADtjz41BWDOx71Fc7SS56).
-2. Download the latest buyer package.
-3. Extract the downloaded ZIP file.
-4. Read `README-FIRST.txt` and follow the included customer instructions.
-5. Launch the application using the supplied instructions.
+2. Download and extract the buyer ZIP package.
+3. Read `README-FIRST.txt` and `CUSTOMER-INSTRUCTIONS.txt`.
+4. Follow the supplied setup guide.
 
-The application provides a 7-day trial. Contact the product owner for information about continued access after the trial.
+The application includes a 7-day trial. See [CONTACT.md](CONTACT.md) for packages, activation and support.
 
-## Important notes
+## Contact
 
-- This repository contains public product information only.
-- The application source code, seller tools, owner dashboard, databases, customer records, session data and private configuration are not published here.
-- Do not upload private customer information, credentials, API keys, license secrets or internal business files to this repository.
-- Product capabilities and availability may change; consult the current buyer package and its documentation.
+WhatsApp **[+92 336 3886673](https://wa.me/923363886673)** for enquiries, trial and support.
 
-## Support
+## Important
 
-For installation or product questions, use the support contact provided by the product owner or in the buyer package.
+- This repository contains public product information and demonstration media only.
+- Application source code, seller tools, owner dashboard, databases, customer records, session data and private configuration are not published here.
+- Never share your WhatsApp QR code, passwords, license secrets or files from the application's data folder.
 
-## Product updates
+## Public updates
 
-See [CHANGELOG.md](CHANGELOG.md) for public-facing release notes.
+See [CHANGELOG.md](CHANGELOG.md).
