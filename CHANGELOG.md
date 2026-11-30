@@ -2,10 +2,10 @@
 
 This file records customer-facing changes to the PropScan-PK buyer edition.
 
-## Initial public showcase
+## Public buyer showcase
 
-- Created the public buyer-facing GitHub repository.
-- Added product overview, download and general installation guidance.
-- Linked the buyer download folder.
-
-Detailed application changes will be added when confirmed for public release.
+- Added product overview and feature guide.
+- Added customer-facing package, trial, payment and activation information.
+- Added three demonstration videos, promotional posters and demonstration stills.
+- Added WhatsApp contact and support instructions.
+- Kept the repository limited to buyer-facing materials; no application source or seller-side files are included.
