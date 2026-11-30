@@ -9,7 +9,7 @@ PropScan-PK is designed to help real estate professionals explore property infor
 
 ## Get PropScan-PK
 
-**[Open the buyer download folder]( https://drive.google.com/drive/folders/12SbIlDxdwkOADtjz41BWDOx71Fc7SS56 )**
+**[Open the buyer download folder](https://drive.google.com/drive/folders/12SbIlDxdwkOADtjz41BWDOx71Fc7SS56)**
 
 The download folder contains the current buyer package and its customer instructions. Please read the included `README-FIRST` and customer instructions before installation.
 
