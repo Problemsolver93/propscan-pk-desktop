@@ -22,7 +22,7 @@ PropScan-PK reads property posts from the WhatsApp groups you choose and present
 
 - [Short hook reel](media/videos/01-hook-reel.mp4)
 - [Feature explainer](media/videos/02-explainer.mp4)
-- [Public setup guide](media/videos/03-setup-guide-public.mp4)
+- [Public setup guide](media/videos/03-setup-guide.mp4)
 
 ## What it does
 
