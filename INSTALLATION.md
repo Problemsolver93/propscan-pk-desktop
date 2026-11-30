@@ -15,4 +15,4 @@ The buyer application includes a 7-day trial. Follow the in-app instructions for
 
 ## Need help?
 
-Please include the step you reached and the exact error message when requesting support. Do not send passwords, private customer records or other sensitive information.
+Contact [+92 336 3886673 on WhatsApp](https://wa.me/923363886673). Include the step you reached and the exact error message, if one appears. Never send passwords, your WhatsApp QR code or private customer records.
